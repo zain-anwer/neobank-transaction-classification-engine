@@ -1,0 +1,6 @@
+,coverage,consistency_among_resolved,distinct_counterparties
+Baseline A: exact on cleaned string (no rules),0.3912,0.9331,368.0
+Rules + exact,0.5783,0.7967,364.0
++ alias,0.7357,0.8379,288.0
++ fuzzy,0.7357,0.8379,288.0
++ cluster (full resolver),0.7958,0.8501,287.0

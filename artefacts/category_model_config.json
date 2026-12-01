@@ -1,0 +1,129 @@
+{
+  "classes": [
+    "amazon",
+    "bills",
+    "cash",
+    "clothes",
+    "dine out",
+    "entertainment",
+    "fitness",
+    "groceries",
+    "home improvement",
+    "hotels",
+    "insurance",
+    "interest",
+    "investment",
+    "mortgage",
+    "other shopping",
+    "others",
+    "paycheck",
+    "savings",
+    "services",
+    "services/home improvement",
+    "supplementary income",
+    "travel",
+    "rare_other"
+  ],
+  "k_lags": 3,
+  "use_context": false,
+  "rare_min": 10,
+  "lgbm_params": {
+    "num_leaves": 15,
+    "learning_rate": 0.08,
+    "min_child_samples": 8,
+    "colsample_bytree": 0.5,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "reg_lambda": 1.0
+  },
+  "best_iteration": 38,
+  "blend_weight": 0.25,
+  "blend_grid": {
+    "0.0": 0.8505578324372343,
+    "0.25": 0.8448208217444756,
+    "0.5": 0.8618370622229947,
+    "0.75": 0.8983706798102722,
+    "1.0": 0.9866962466275775
+  },
+  "temperature": 1.0,
+  "calibration_source": "pooled out-of-time predictions (2328 rows), temperature not applied (T=1)",
+  "t_high": 0.47,
+  "t_low": 0.3,
+  "direction_constraint": false,
+  "required_columns": [
+    "Transaction Date",
+    "Transaction Type",
+    "Transaction Description",
+    "Debit Amount",
+    "Credit Amount"
+  ],
+  "seed": 42,
+  "split": {
+    "test_frac": 0.2,
+    "val_frac": 0.15,
+    "test_start": "2020-09-01",
+    "val_start": "2018-09-01"
+  },
+  "folds": [
+    [
+      "fold1 2017-12-01..2018-12-31",
+      "2017-12-01",
+      "2019-01-01"
+    ],
+    [
+      "fold2 2019-01-01..2019-09-30",
+      "2019-01-01",
+      "2019-10-01"
+    ],
+    [
+      "fold3 2019-10-01..2020-08-31",
+      "2019-10-01",
+      "2020-09-01"
+    ],
+    [
+      "headline test 2020-09-01..",
+      "2020-09-01",
+      "2022-07-26"
+    ]
+  ],
+  "tuned_with_optuna": false,
+  "use_temperature": false,
+  "headline_test_metrics": {
+    "accuracy": 0.8636,
+    "macro_f1": 0.7393,
+    "weighted_f1": 0.8609,
+    "top2_accuracy": 0.9099,
+    "log_loss": 0.4805,
+    "brier": 0.1825,
+    "ece": 0.0418
+  },
+  "routing_test": [
+    {
+      "route": "auto_accept",
+      "rows": 1908,
+      "accuracy": 0.9675,
+      "mean_confidence": 0.9528,
+      "share": 0.8185
+    },
+    {
+      "route": "manual_review",
+      "rows": 204,
+      "accuracy": 0.4657,
+      "mean_confidence": 0.3898,
+      "share": 0.0875
+    },
+    {
+      "route": "unknown",
+      "rows": 219,
+      "accuracy": 0.3288,
+      "mean_confidence": 0.2372,
+      "share": 0.094
+    }
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0"
+  }
+}

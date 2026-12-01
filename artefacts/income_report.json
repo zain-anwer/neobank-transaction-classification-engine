@@ -1,0 +1,340 @@
+{
+  "frozen": {
+    "SALARY_T": 0.55,
+    "CALIBRATION": {
+      "x": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333,
+        0.3333,
+        0.3333,
+        0.5,
+        0.5789,
+        0.5789,
+        0.5789,
+        0.5789,
+        1.0
+      ]
+    }
+  },
+  "validation_sweep": [
+    {
+      "SALARY_T": 0.4,
+      "precision": 0.7429,
+      "recall": 1.0,
+      "f1": 0.8525,
+      "flagged": 35
+    },
+    {
+      "SALARY_T": 0.45,
+      "precision": 0.7429,
+      "recall": 1.0,
+      "f1": 0.8525,
+      "flagged": 35
+    },
+    {
+      "SALARY_T": 0.5,
+      "precision": 0.8966,
+      "recall": 1.0,
+      "f1": 0.9455,
+      "flagged": 29
+    },
+    {
+      "SALARY_T": 0.55,
+      "precision": 0.8966,
+      "recall": 1.0,
+      "f1": 0.9455,
+      "flagged": 29
+    },
+    {
+      "SALARY_T": 0.6,
+      "precision": 0.8929,
+      "recall": 0.9615,
+      "f1": 0.9259,
+      "flagged": 28
+    },
+    {
+      "SALARY_T": 0.65,
+      "precision": 0.8929,
+      "recall": 0.9615,
+      "f1": 0.9259,
+      "flagged": 28
+    },
+    {
+      "SALARY_T": 0.7,
+      "precision": 0.8889,
+      "recall": 0.9231,
+      "f1": 0.9057,
+      "flagged": 27
+    },
+    {
+      "SALARY_T": 0.75,
+      "precision": 0.92,
+      "recall": 0.8846,
+      "f1": 0.902,
+      "flagged": 25
+    },
+    {
+      "SALARY_T": 0.8,
+      "precision": 0.95,
+      "recall": 0.7308,
+      "f1": 0.8261,
+      "flagged": 20
+    },
+    {
+      "SALARY_T": 0.85,
+      "precision": 0.95,
+      "recall": 0.7308,
+      "f1": 0.8261,
+      "flagged": 20
+    },
+    {
+      "SALARY_T": 0.9,
+      "precision": 0.9412,
+      "recall": 0.6154,
+      "f1": 0.7442,
+      "flagged": 17
+    },
+    {
+      "SALARY_T": 0.95,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "flagged": 13
+    }
+  ],
+  "test": [
+    {
+      "method": "Income detector (frozen)",
+      "level": "row",
+      "n": 183,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "method": "Income detector (frozen)",
+      "level": "stream",
+      "n": 37,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "method": "Baseline: category model prob_paycheck >= 0.5",
+      "level": "row",
+      "n": 183,
+      "precision": 0.9167,
+      "recall": 1.0,
+      "f1": 0.9565
+    },
+    {
+      "method": "Baseline: category model prob_paycheck >= 0.5",
+      "level": "stream",
+      "n": 37,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "method": "Baseline: BGC and recurring monthly",
+      "level": "row",
+      "n": 183,
+      "precision": 0.9167,
+      "recall": 1.0,
+      "f1": 0.9565
+    },
+    {
+      "method": "Baseline: BGC and recurring monthly",
+      "level": "stream",
+      "n": 37,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "calibration_test": [
+    {
+      "score": "raw salary_score",
+      "brier": 0.1746,
+      "ece": 0.3563
+    },
+    {
+      "score": "employer_confidence (calibrated on validation)",
+      "brier": 0.0253,
+      "ece": 0.0582
+    }
+  ],
+  "personas": [
+    {
+      "persona": "stable_monthly",
+      "salary_rows": 18,
+      "tp": 17,
+      "fp": 0,
+      "fn": 1,
+      "employers_found": "acme logistics",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 0,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.9951,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "employer_change",
+      "salary_rows": 18,
+      "tp": 16,
+      "fp": 0,
+      "fn": 2,
+      "employers_found": "contoso salary, northwind traders",
+      "change_flag_true": 1,
+      "change_flag_pred": 1,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 14,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.9954,
+      "change_events_detected": "1/1"
+    },
+    {
+      "persona": "income_gap",
+      "salary_rows": 15,
+      "tp": 14,
+      "fp": 0,
+      "fn": 1,
+      "employers_found": "fabrikam",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 72,
+      "gap_rows_pred": 72,
+      "gap_rows_hit": 72,
+      "final_income_stability": 0.9951,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "weekly_agency_pay",
+      "salary_rows": 78,
+      "tp": 77,
+      "fp": 0,
+      "fn": 1,
+      "employers_found": "quickstaff agency",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 0,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.8899,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "family_support_no_salary",
+      "salary_rows": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "employers_found": "-",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 0,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.0,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "gig_irregular_no_salary",
+      "salary_rows": 0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "employers_found": "uber",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 204,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.0,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "salary_plus_expense_refunds",
+      "salary_rows": 18,
+      "tp": 17,
+      "fp": 0,
+      "fn": 1,
+      "employers_found": "globex",
+      "change_flag_true": 0,
+      "change_flag_pred": 0,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 0,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.9942,
+      "change_events_detected": "0/0"
+    },
+    {
+      "persona": "second_job",
+      "salary_rows": 30,
+      "tp": 29,
+      "fp": 0,
+      "fn": 1,
+      "employers_found": "hooli, initech payroll",
+      "change_flag_true": 1,
+      "change_flag_pred": 1,
+      "change_flag_hit": 0,
+      "gap_rows_true": 0,
+      "gap_rows_pred": 0,
+      "gap_rows_hit": 0,
+      "final_income_stability": 0.9966,
+      "change_events_detected": "1/1"
+    }
+  ],
+  "persona_pooled": {
+    "precision": 0.9826589595375722,
+    "recall": 0.96045197740113,
+    "f1": 0.9714285714285714,
+    "change_event_recall": 1.0,
+    "change_event_precision": 1.0,
+    "gap_row_precision": 0.2482758620689655,
+    "gap_row_recall": 1.0
+  }
+}

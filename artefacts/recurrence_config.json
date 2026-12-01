@@ -1,0 +1,43 @@
+{
+  "BASE_TOL": {
+    "weekly": [
+      7,
+      2
+    ],
+    "fortnightly": [
+      14,
+      3
+    ],
+    "monthly": [
+      30.4,
+      5
+    ],
+    "quarterly": [
+      91,
+      8
+    ],
+    "yearly": [
+      365,
+      10
+    ]
+  },
+  "TOL_SCALE": 0.5,
+  "MIN_REG": 0.5,
+  "MIN_OCC": 3,
+  "WINDOW": 6,
+  "FIXED_CV": 0.05,
+  "HIGH_FREQ": [
+    "weekly",
+    "fortnightly"
+  ],
+  "HF_MAX_AMOUNT_CV": 0.05,
+  "CONF_WEIGHTS": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "PROXY_TYPES": [
+    "SO",
+    "DD"
+  ]
+}

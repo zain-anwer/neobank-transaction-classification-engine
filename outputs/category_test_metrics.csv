@@ -1,0 +1,7 @@
+model,accuracy,macro_f1,weighted_f1,top2_accuracy,log_loss,brier,ece
+LightGBM (uncalibrated),0.87216,0.73844,0.87044,0.90519,0.53608,0.1969,0.05775
+LogReg (uncalibrated),0.86057,0.77693,0.85663,0.91592,0.48588,0.1845,0.03405
+Blend (T=1),0.86358,0.73926,0.86093,0.90991,0.48048,0.18254,0.04184
+Blend + validation temperature (1.10),0.86358,0.73926,0.86093,0.90991,0.496,0.18569,0.05542
+Blend + pooled-fold temperature (1.06),0.86358,0.73926,0.86093,0.90991,0.48918,0.18431,0.0437
+"FINAL (T=1.00, chosen by the pre-test check)",0.86358,0.73926,0.86093,0.90991,0.48048,0.18254,0.04184

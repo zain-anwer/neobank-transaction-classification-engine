@@ -1,0 +1,86 @@
+{
+  "frozen": {
+    "BASE_TOL": {
+      "weekly": [
+        7,
+        2
+      ],
+      "fortnightly": [
+        14,
+        3
+      ],
+      "monthly": [
+        30.4,
+        5
+      ],
+      "quarterly": [
+        91,
+        8
+      ],
+      "yearly": [
+        365,
+        10
+      ]
+    },
+    "TOL_SCALE": 0.5,
+    "MIN_REG": 0.5,
+    "MIN_OCC": 3,
+    "WINDOW": 6,
+    "FIXED_CV": 0.05,
+    "HIGH_FREQ": [
+      "weekly",
+      "fortnightly"
+    ],
+    "HF_MAX_AMOUNT_CV": 0.05,
+    "CONF_WEIGHTS": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "PROXY_TYPES": [
+      "SO",
+      "DD"
+    ]
+  },
+  "chosen_on": "validation F1 vs SO/DD proxy",
+  "headline_test": [
+    {
+      "label": "SO/DD proxy",
+      "method": "Baseline: stream has >= 3 txns",
+      "precision": 0.0809,
+      "recall": 0.9773,
+      "F1": 0.1495,
+      "flagged_share": 0.9116
+    },
+    {
+      "label": "SO/DD proxy",
+      "method": "Rule-based recurrence",
+      "precision": 0.4533,
+      "recall": 0.9091,
+      "F1": 0.6049,
+      "flagged_share": 0.1514
+    },
+    {
+      "label": "recurring-by-nature proxy",
+      "method": "Baseline: stream has >= 3 txns",
+      "precision": 0.1148,
+      "recall": 0.976,
+      "F1": 0.2055,
+      "flagged_share": 0.9116
+    },
+    {
+      "label": "recurring-by-nature proxy",
+      "method": "Rule-based recurrence",
+      "precision": 0.6516,
+      "recall": 0.92,
+      "F1": 0.7629,
+      "flagged_share": 0.1514
+    }
+  ],
+  "stream_level_test": {
+    "streams": 132.0,
+    "precision": 0.7142857142857143,
+    "recall": 0.9375,
+    "f1": 0.8108108108108109
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "frozen": {
+    "FUZZY_T": 85.0,
+    "CLUSTER_DIST": 0.3,
+    "ASSIGN_SIM": 0.8,
+    "PURITY_MIN": 0.9,
+    "split": {
+      "test_frac": 0.2,
+      "val_frac": 0.15,
+      "val_start": "2018-09-01",
+      "test_start": "2020-09-01"
+    },
+    "seed": 42
+  },
+  "evaluated": {
+    "ALIAS_DICTIONARY": {
+      "amazon": [
+        "amazon",
+        "amznmktplace",
+        "amzn",
+        "amz amazon",
+        "amzn mktp"
+      ],
+      "audible": [
+        "audible"
+      ],
+      "tesco": [
+        "tesco"
+      ],
+      "sainsburys": [
+        "sainsburys",
+        "sainsbury s",
+        "js grocery"
+      ],
+      "marks and spencer": [
+        "marks spencer"
+      ],
+      "lidl": [
+        "lidl"
+      ],
+      "co-op": [
+        "co op group"
+      ],
+      "poundland": [
+        "poundland"
+      ],
+      "holland and barrett": [
+        "holland barrett"
+      ],
+      "virgin media": [
+        "virgin media"
+      ],
+      "good energy": [
+        "good energy"
+      ],
+      "talktalk": [
+        "talktalk"
+      ],
+      "o2": [
+        "o"
+      ],
+      "arriva trains": [
+        "arriva trains"
+      ],
+      "tfw rail": [
+        "tfw rail"
+      ],
+      "gwr": [
+        "gwr websales"
+      ],
+      "uber": [
+        "uber"
+      ],
+      "ryanair": [
+        "ryanair"
+      ],
+      "klm": [
+        "klm"
+      ],
+      "expedia": [
+        "expedia"
+      ],
+      "swansea university": [
+        "swansea university",
+        "swansea uni"
+      ],
+      "university of nottingham": [
+        "univ of nottingham"
+      ],
+      "middlesex university": [
+        "middlesex univ"
+      ],
+      "google": [
+        "google ireland"
+      ],
+      "swansea council": [
+        "cc swansea c tax"
+      ],
+      "nottingham city council": [
+        "nottm city counc"
+      ],
+      "welsh water": [
+        "dwr cymru"
+      ],
+      "severn trent water": [
+        "severn trent"
+      ],
+      "tv licensing": [
+        "tv licence"
+      ],
+      "zurich": [
+        "zurich"
+      ],
+      "aviva": [
+        "aviva life"
+      ],
+      "lv": [
+        "lv life"
+      ],
+      "assurant": [
+        "assurant inter"
+      ],
+      "corgi homeplan": [
+        "corgi homeplan"
+      ],
+      "natwest": [
+        "natwest bank"
+      ],
+      "principality building society": [
+        "principality bs"
+      ],
+      "tristrams lettings": [
+        "tristrams lettings"
+      ],
+      "brontosaurus vegan": [
+        "brontosaurus vegan"
+      ],
+      "deliveroo": [
+        "deliveroo",
+        "deliveroocouk"
+      ],
+      "starbucks": [
+        "starbucks"
+      ],
+      "greggs": [
+        "greggs"
+      ],
+      "the gym": [
+        "the gym"
+      ],
+      "interactive investor": [
+        "www iii"
+      ],
+      "tradinguk": [
+        "tradinguk"
+      ],
+      "ucu": [
+        "ucu b account",
+        "univ col union"
+      ],
+      "ikea": [
+        "ikea"
+      ],
+      "wilko": [
+        "wilko"
+      ],
+      "tk maxx": [
+        "t k maxx"
+      ],
+      "post office": [
+        "post office"
+      ],
+      "bank_internal": [
+        "save the change",
+        "non gbp trans fee",
+        "non stg trans fee",
+        "non gbp purch fee",
+        "non stg purch fee",
+        "non stg cash fee",
+        "foreign cash fee",
+        "account fee",
+        "club lloyds fee",
+        "club lloyds waived",
+        "interest gross",
+        "interest net",
+        "esavings account"
+      ]
+    },
+    "NOISE_TOKENS": [
+      "corp",
+      "gb",
+      "grp",
+      "inc",
+      "limited",
+      "ltd",
+      "online",
+      "payment",
+      "payments",
+      "plc",
+      "pos",
+      "pymts",
+      "retail",
+      "services",
+      "store",
+      "stores",
+      "uk"
+    ],
+    "MERCHANT_INDICATORS": [
+      "agency",
+      "amazon",
+      "apple",
+      "argos",
+      "asda",
+      "bank",
+      "client",
+      "corp",
+      "council",
+      "google",
+      "inc",
+      "legal",
+      "limited",
+      "ltd",
+      "natwest",
+      "netflix",
+      "paypal",
+      "payroll",
+      "plc",
+      "sainsburys",
+      "salary",
+      "spotify",
+      "tesco",
+      "trading",
+      "univ",
+      "university",
+      "wages"
+    ],
+    "TYPE_RULES": {
+      "CPT": "atm_cash_withdrawal",
+      "FEE": "bank_internal",
+      "INT": "bank_internal"
+    },
+    "FUZZY_T": 85.0,
+    "FUZZY_SCORER": "token_sort_ratio",
+    "FUZZY_MIN_LEN": 4,
+    "CLUSTER_DIST": 0.3,
+    "ASSIGN_SIM": 0.8,
+    "ALIAS_CONF": 0.95,
+    "n_clusters": 344,
+    "n_merchant_categories": 396,
+    "pruned_aliases": [
+      [
+        "sainsburys",
+        "js online grocery"
+      ],
+      [
+        "octopus energy",
+        "octopus energy"
+      ],
+      [
+        "hp instant ink",
+        "hpi instant ink"
+      ],
+      [
+        "hp instant ink",
+        "instant ink"
+      ],
+      [
+        "east midlands railway",
+        "east mids railway"
+      ],
+      [
+        "barclays mortgage",
+        "barclays mtges"
+      ],
+      [
+        "subway",
+        "subway"
+      ],
+      [
+        "dominos",
+        "domino s pizza"
+      ],
+      [
+        "interactive investor",
+        "iisl client"
+      ],
+      [
+        "netflix",
+        "netflix"
+      ],
+      [
+        "spotify",
+        "spotify"
+      ]
+    ]
+  },
+  "deployment": {
+    "ALIAS_DICTIONARY": {
+      "amazon": [
+        "amazon",
+        "amznmktplace",
+        "amzn",
+        "amz amazon",
+        "amzn mktp"
+      ],
+      "audible": [
+        "audible"
+      ],
+      "tesco": [
+        "tesco"
+      ],
+      "sainsburys": [
+        "sainsburys",
+        "sainsbury s",
+        "js grocery"
+      ],
+      "marks and spencer": [
+        "marks spencer"
+      ],
+      "lidl": [
+        "lidl"
+      ],
+      "co-op": [
+        "co op group"
+      ],
+      "poundland": [
+        "poundland"
+      ],
+      "holland and barrett": [
+        "holland barrett"
+      ],
+      "virgin media": [
+        "virgin media"
+      ],
+      "good energy": [
+        "good energy"
+      ],
+      "octopus energy": [
+        "octopus energy"
+      ],
+      "talktalk": [
+        "talktalk"
+      ],
+      "o2": [
+        "o"
+      ],
+      "hp instant ink": [
+        "hpi instant ink",
+        "instant ink"
+      ],
+      "arriva trains": [
+        "arriva trains"
+      ],
+      "tfw rail": [
+        "tfw rail"
+      ],
+      "east midlands railway": [
+        "east mids railway"
+      ],
+      "gwr": [
+        "gwr websales"
+      ],
+      "uber": [
+        "uber"
+      ],
+      "ryanair": [
+        "ryanair"
+      ],
+      "klm": [
+        "klm"
+      ],
+      "expedia": [
+        "expedia"
+      ],
+      "swansea university": [
+        "swansea university",
+        "swansea uni"
+      ],
+      "university of nottingham": [
+        "univ of nottingham"
+      ],
+      "middlesex university": [
+        "middlesex univ"
+      ],
+      "google": [
+        "google ireland"
+      ],
+      "swansea council": [
+        "cc swansea c tax"
+      ],
+      "nottingham city council": [
+        "nottm city counc"
+      ],
+      "welsh water": [
+        "dwr cymru"
+      ],
+      "severn trent water": [
+        "severn trent"
+      ],
+      "tv licensing": [
+        "tv licence"
+      ],
+      "zurich": [
+        "zurich"
+      ],
+      "aviva": [
+        "aviva life"
+      ],
+      "lv": [
+        "lv life"
+      ],
+      "assurant": [
+        "assurant inter"
+      ],
+      "corgi homeplan": [
+        "corgi homeplan"
+      ],
+      "natwest": [
+        "natwest bank"
+      ],
+      "barclays mortgage": [
+        "barclays mtges"
+      ],
+      "principality building society": [
+        "principality bs"
+      ],
+      "tristrams lettings": [
+        "tristrams lettings"
+      ],
+      "brontosaurus vegan": [
+        "brontosaurus vegan"
+      ],
+      "deliveroo": [
+        "deliveroo",
+        "deliveroocouk"
+      ],
+      "starbucks": [
+        "starbucks"
+      ],
+      "greggs": [
+        "greggs"
+      ],
+      "subway": [
+        "subway"
+      ],
+      "dominos": [
+        "domino s pizza"
+      ],
+      "the gym": [
+        "the gym"
+      ],
+      "interactive investor": [
+        "www iii",
+        "iisl client"
+      ],
+      "tradinguk": [
+        "tradinguk"
+      ],
+      "ucu": [
+        "ucu b account",
+        "univ col union"
+      ],
+      "ikea": [
+        "ikea"
+      ],
+      "wilko": [
+        "wilko"
+      ],
+      "tk maxx": [
+        "t k maxx"
+      ],
+      "post office": [
+        "post office"
+      ],
+      "bank_internal": [
+        "save the change",
+        "non gbp trans fee",
+        "non stg trans fee",
+        "non gbp purch fee",
+        "non stg purch fee",
+        "non stg cash fee",
+        "foreign cash fee",
+        "account fee",
+        "club lloyds fee",
+        "club lloyds waived",
+        "interest gross",
+        "interest net",
+        "esavings account"
+      ]
+    },
+    "NOISE_TOKENS": [
+      "corp",
+      "gb",
+      "grp",
+      "inc",
+      "limited",
+      "ltd",
+      "online",
+      "payment",
+      "payments",
+      "plc",
+      "pos",
+      "pymts",
+      "retail",
+      "services",
+      "store",
+      "stores",
+      "uk"
+    ],
+    "MERCHANT_INDICATORS": [
+      "agency",
+      "amazon",
+      "apple",
+      "argos",
+      "asda",
+      "bank",
+      "client",
+      "corp",
+      "council",
+      "google",
+      "inc",
+      "legal",
+      "limited",
+      "ltd",
+      "natwest",
+      "netflix",
+      "paypal",
+      "payroll",
+      "plc",
+      "sainsburys",
+      "salary",
+      "spotify",
+      "tesco",
+      "trading",
+      "univ",
+      "university",
+      "wages"
+    ],
+    "TYPE_RULES": {
+      "CPT": "atm_cash_withdrawal",
+      "FEE": "bank_internal",
+      "INT": "bank_internal"
+    },
+    "FUZZY_T": 85.0,
+    "FUZZY_SCORER": "token_sort_ratio",
+    "FUZZY_MIN_LEN": 4,
+    "CLUSTER_DIST": 0.3,
+    "ASSIGN_SIM": 0.8,
+    "ALIAS_CONF": 0.95,
+    "n_clusters": 548,
+    "n_merchant_categories": 606,
+    "pruned_aliases": [
+      [
+        "sainsburys",
+        "js online grocery"
+      ],
+      [
+        "netflix",
+        "netflix"
+      ],
+      [
+        "spotify",
+        "spotify"
+      ]
+    ]
+  },
+  "headline_test": {
+    "coverage": 0.7957957957957958,
+    "category_consistency": 0.8501347708894879,
+    "by_layer": [
+      {
+        "resolution_method": "layer1_exact",
+        "rows": 1049,
+        "share": 0.45,
+        "unseen_share": 0.0038,
+        "category_consistency": 0.9295,
+        "mean_match_conf": 1.0
+      },
+      {
+        "resolution_method": "layer2_alias",
+        "rows": 367,
+        "share": 0.1574,
+        "unseen_share": 0.5886,
+        "category_consistency": 0.9891,
+        "mean_match_conf": 0.95
+      },
+      {
+        "resolution_method": "layer4_cluster",
+        "rows": 140,
+        "share": 0.0601,
+        "unseen_share": 0.0429,
+        "category_consistency": 1.0,
+        "mean_match_conf": 0.9747
+      },
+      {
+        "resolution_method": "layer5_unknown",
+        "rows": 476,
+        "share": 0.2042,
+        "unseen_share": 1.0,
+        "category_consistency": 0.0,
+        "mean_match_conf": 0.0
+      },
+      {
+        "resolution_method": "p2p_rule",
+        "rows": 251,
+        "share": 0.1077,
+        "unseen_share": 0.5976,
+        "category_consistency": 0.2948,
+        "mean_match_conf": 1.0
+      },
+      {
+        "resolution_method": "type_rule",
+        "rows": 48,
+        "share": 0.0206,
+        "unseen_share": 0.3333,
+        "category_consistency": 0.5208,
+        "mean_match_conf": 1.0
+      }
+    ]
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1"
+  }
+}
