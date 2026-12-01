@@ -19,16 +19,16 @@ out = pipe.run(df)                              # df: Transaction Date, Transact
 out = pipe.run(new_rows, history=earlier_rows)  # incremental scoring with the customer's history as context
 ```
 
-You can re-run everything with `bash run_all.sh`, which executes notebooks 01 to 04 in order. The whole run takes about 3 minutes on a CPU.
+You can re-run everything with `bash run_all.sh`, which executes notebooks 03 to 06 in order. The whole run takes about 3 minutes on a CPU.
 
 ## What is in the folder
 
 | Path | What it is |
 |---|---|
-| `notebooks/01_merchant_resolution.ipynb` | Builds, tunes and evaluates the merchant resolver. Writes `src/merchant_resolver.py`. |
-| `notebooks/02_recurrence_detection.ipynb` | Tunes and evaluates the recurrence rules. Writes `src/recurrence_detector.py`. |
-| `notebooks/03_category_classification.ipynb` | Trains and evaluates the category model. Writes `src/category_classifier.py`. |
-| `notebooks/04_income_employer_detection.ipynb` | Income and employer detection (step 7), the synthetic personas, the end-to-end pipeline and the contract checks. |
+| `notebooks/03_merchant_resolution.ipynb` | Builds, tunes and evaluates the merchant resolver. Writes `src/merchant_resolver.py`. |
+| `notebooks/04_recurrence_detection.ipynb` | Tunes and evaluates the recurrence rules. Writes `src/recurrence_detector.py`. |
+| `notebooks/05_category_classification.ipynb` | Trains and evaluates the category model. Writes `src/category_classifier.py`. |
+| `notebooks/06_income_employer_detection.ipynb` | Income and employer detection (step 7), the synthetic personas, the end-to-end pipeline and the contract checks. |
 | `src/` | Standalone modules, plus `enrich_pipeline.py` (the loader) and `leakage.py` / `personas.py` (used for evaluation only). |
 | `artefacts/` | Frozen settings and models (see below). |
 | `outputs/moneyvis_fully_enriched.csv` | The full dataset passed through the deployment pipeline: 11,557 rows, 67 added columns. |

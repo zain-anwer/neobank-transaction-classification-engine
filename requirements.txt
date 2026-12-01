@@ -6,4 +6,6 @@ rapidfuzz>=3.0
 scipy
 joblib
 matplotlib
+seaborn
+holidays
 # optional: optuna (TUNE=1 in notebook 03), jupyter/nbconvert to run the notebooks headless
